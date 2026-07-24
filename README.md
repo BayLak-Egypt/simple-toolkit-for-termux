@@ -11,7 +11,7 @@
     </td>
   </tr>
 </table>
-<img width="450" height="1036" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" />
+<img width="400" height="986" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" />
 
 ---
  A powerful and elegant modular framework for Termux. Features a smart plugin system for effortless tool management, stunning custom UI banners, auto-dependency verification, and smooth navigation. Level up your workflow! 🛠️✨
