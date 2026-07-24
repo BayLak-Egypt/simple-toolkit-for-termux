@@ -116,12 +116,7 @@ Follow these steps one by one to install and run the toolkit on Termux:
    cd simple-toolkit-for-termux
    ```
 
-5. Install the required Python libraries:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-6. Run the tool:
+5. Run the tool:
    ```bash
    python main.py
    ```
