@@ -82,6 +82,7 @@
     </td>
   </tr>
 </table>
+---
 
 
 ### 📥 Installation & Setup
