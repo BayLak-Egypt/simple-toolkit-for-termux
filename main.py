@@ -4,6 +4,8 @@ import importlib.util
 import json
 import random
 import color
+import libpythonhelper  # استيراد مساعد التثبيت الذي أنشأته
+
 LIBRARY_DIR = os.path.join(os.path.dirname(__file__), 'library')
 GROUP_FILE_PATH = os.path.join(LIBRARY_DIR, 'group.js')
 UPDATE_FILE_PATH = os.path.join(os.path.dirname(__file__), 'update.py')
@@ -11,7 +13,9 @@ ABOUT_FILE_PATH = os.path.join(os.path.dirname(__file__), 'about.py')
 STAR_TXT_PATH = os.path.join(os.path.dirname(__file__), 'star.txt')
 CHECK_FILE_PATH = os.path.join(os.path.dirname(__file__), 'check.py')
 CHECK_CONFIG_PATH = os.path.join(os.path.dirname(__file__), 'check.js')
+
 _FIXED_THEME = None
+
 def get_fixed_theme():
     """اختيار لون عشوائي وثبته طوال فترة تشغيل الأداة"""
     global _FIXED_THEME
@@ -25,6 +29,7 @@ def get_fixed_theme():
         ]
         _FIXED_THEME = random.choice(themes)
     return _FIXED_THEME
+
 def apply_gradient_to_text(text, start_rgb, end_rgb):
     result = ""
     total_chars = len(text)
@@ -38,6 +43,7 @@ def apply_gradient_to_text(text, start_rgb, end_rgb):
         b = int(start_rgb[2] + factor * (end_rgb[2] - start_rgb[2]))
         result += f"\033[1;38;2;{r};{g};{b}m{char}\033[0m"
     return result
+
 def show_star_banner():
     """عرض البانر باللون الثابت الذي لا يتغير عند التنقل بين الصفحات"""
     if not os.path.exists(STAR_TXT_PATH):
@@ -74,6 +80,7 @@ def show_star_banner():
                 print(f"{star_color}{line}{reset_color}")
     except Exception as e:
         print(f"{color.RED}[!] Error displaying star banner: {e}{color.RESET}")
+
 def load_auto_check_setting():
     """قراءة حالة الفحص التلقائي من ملف check.js (افتراضياً True إذا لم يوجد الملف)"""
     if not os.path.exists(CHECK_CONFIG_PATH):
@@ -89,6 +96,7 @@ def load_auto_check_setting():
             return data.get("auto_check", True)
     except Exception:
         return True
+
 def save_auto_check_setting(status):
     """حفظ حالة الفحص التلقائي داخل ملف check.js"""
     try:
@@ -97,6 +105,7 @@ def save_auto_check_setting(status):
             f.write(f"const autoCheckConfig = {json.dumps(data, indent=4)};\n")
     except Exception as e:
         print(f"{color.RED}[!] Error saving check.js: {e}{color.RESET}")
+
 def run_checker():
     """تشغيل ملف check.py يدوياً أو عند الحاجة"""
     os.system('clear' if os.name == 'posix' else 'cls')
@@ -116,6 +125,7 @@ def run_checker():
     else:
         print(f"{color.RED}[!] check.py file not found.{color.RESET}")
     input(f"\n{color.WHITE}Press Enter to return...{color.RESET}")
+
 def run_checker_at_startup():
     """تشغيل ملف check.py تلقائياً عند بدء التشغيل إذا كان الخيار مفعل"""
     if load_auto_check_setting() and os.path.exists(CHECK_FILE_PATH):
@@ -130,6 +140,7 @@ def run_checker_at_startup():
         except Exception as e:
             print(f"\033[1;31m[!] Error running check.py: {e}{color.RESET}")
             input("\nPress Enter to continue anyway...")
+
 def load_groups():
     if not os.path.exists(GROUP_FILE_PATH):
         return {}
@@ -148,11 +159,13 @@ def load_groups():
     except Exception as e:
         print(f"{color.RED}[!] Error reading group.js: {e}{color.RESET}")
         return {}
+
 def load_plugins():
     plugins = []
     if not os.path.exists(LIBRARY_DIR):
         os.makedirs(LIBRARY_DIR)
         return plugins
+    
     for root, dirs, files in os.walk(LIBRARY_DIR):
         for filename in files:
             if filename == "group.js":
@@ -162,26 +175,36 @@ def load_plugins():
                 module_path = os.path.join(root, filename)
                 relative_path = os.path.relpath(module_path, LIBRARY_DIR)
                 unique_module_name = relative_path.replace(os.sep, ".").replace(".py", "")
-                try:
-                    spec = importlib.util.spec_from_file_location(unique_module_name, module_path)
-                    if spec and spec.loader:
-                        module = importlib.util.module_from_spec(spec)
-                        sys.modules[unique_module_name] = module
-                        spec.loader.exec_module(module)
-                        if hasattr(module, "run"):
-                            description = getattr(module, "DESCRIPTION", plugin_name)
-                            group_id = getattr(module, "GROUP_ID", 3)
-                            tool_color = getattr(module, "COLOR", color.WHITE)
-                            plugins.append({
-                                "name": plugin_name,
-                                "description": description,
-                                "group_id": group_id,
-                                "color": tool_color,
-                                "module": module
-                            })
-                except Exception as e:
-                    print(f"{color.RED}[!] Error loading file {filename}: {e}{color.RESET}")
+                
+                # حلقة محاولة تحميل البلوجين وتثبيت أي مكتبة ناقصة تلقائياً
+                while True:
+                    try:
+                        spec = importlib.util.spec_from_file_location(unique_module_name, module_path)
+                        if spec and spec.loader:
+                            module = importlib.util.module_from_spec(spec)
+                            sys.modules[unique_module_name] = module
+                            spec.loader.exec_module(module)
+                            if hasattr(module, "run"):
+                                description = getattr(module, "DESCRIPTION", plugin_name)
+                                group_id = getattr(module, "GROUP_ID", 3)
+                                tool_color = getattr(module, "COLOR", color.WHITE)
+                                plugins.append({
+                                    "name": plugin_name,
+                                    "description": description,
+                                    "group_id": group_id,
+                                    "color": tool_color,
+                                    "module": module
+                                })
+                        break
+                    except ModuleNotFoundError as e:
+                        missing_pkg = e.name
+                        print(f"\n{color.YELLOW}[!] Missing library detected: '{missing_pkg}' for plugin {plugin_name}. Installing via libpythonhelper...{color.RESET}")
+                        libpythonhelper.install(missing_pkg)
+                    except Exception as e:
+                        print(f"{color.RED}[!] Error loading file {filename}: {e}{color.RESET}")
+                        break
     return plugins
+
 def run_updater():
     os.system('clear' if os.name == 'posix' else 'cls')
     show_star_banner()
@@ -203,6 +226,7 @@ def run_updater():
     else:
         print(f"{color.RED}[!] update.py file not found in the main directory.{color.RESET}")
         input(f"\n{color.WHITE}Press Enter to return...{color.RESET}")
+
 def show_about():
     os.system('clear' if os.name == 'posix' else 'cls')
     show_star_banner()
@@ -224,6 +248,7 @@ def show_about():
     else:
         print(f"{color.RED}[!] about.py file not found in the main directory.{color.RESET}")
         input(f"\n{color.WHITE}Press Enter to return...{color.RESET}")
+
 def show_group_menu(g_info, g_id):
     while True:
         os.system('clear' if os.name == 'posix' else 'cls')
@@ -250,15 +275,27 @@ def show_group_menu(g_info, g_id):
             os.system('clear' if os.name == 'posix' else 'cls')
             show_star_banner()
             print(f"\n{selected['color']}--- Running: {selected['description']} ---{color.RESET}\n")
-            try:
-                selected["module"].run()
-            except Exception as e:
-                print(f"{color.RED}[!] Error during execution: {e}{color.RESET}")
+            
+            # حلقة تنفيذ البلوجين مع تثبيت المكتبة تلقائياً لو حدث نقص أثناء التشغيل
+            while True:
+                try:
+                    selected["module"].run()
+                    break
+                except ModuleNotFoundError as e:
+                    missing_pkg = e.name
+                    print(f"\n{color.YELLOW}[!] Missing library detected during execution: '{missing_pkg}'. Installing via libpythonhelper...{color.RESET}")
+                    libpythonhelper.install(missing_pkg)
+                    print(f"\n{selected['color']}--- Retrying: {selected['description']} ---{color.RESET}\n")
+                except Exception as e:
+                    print(f"{color.RED}[!] Error during execution: {e}{color.RESET}")
+                    break
+                    
             print(f"\n{color.RED}[0] Press Enter or 0 to return to group menu...{color.RESET}")
             input()
         else:
             print(f"{color.RED}[!] Invalid choice, numbers only.{color.RESET}")
             input(f"{color.WHITE}Press Enter to continue...{color.RESET}")
+
 def main():
     os.system('clear' if os.name == 'posix' else 'cls')
     run_checker_at_startup()
@@ -363,5 +400,6 @@ def main():
         else:
             print(f"{color.RED}[!] Numbers only allowed.{color.RESET}")
             input(f"{color.WHITE}Press Enter to continue...{color.RESET}")
+
 if __name__ == "__main__":
     main()
