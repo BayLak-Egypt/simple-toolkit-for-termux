@@ -1,36 +1,44 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 400px;">
-  <!-- الصف الأول: الهيدر (الشعار والعنوان فقط بدون تكرار للأزرار) -->
+  <!-- الصف الأول: الهيدر (الاسم في المنتصف بدون أيقونة) -->
   <tr>
     <td colspan="2" style="padding-bottom: 15px;">
-      <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; border: 1px solid #e1e4e8; border-radius: 6px; padding: 10px; background-color: #f6f8fa;">
+      <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; border: 1px solid #e1e4e8; border-radius: 6px; padding: 15px 10px; background-color: #f6f8fa;">
         <tr>
-          <td align="center" valign="middle" style="width: 110px;">
-            <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 6px; display: block;">
-          </td>
-          <td valign="middle" style="padding-left: 10px;">
-            <h2 style="margin: 0; font-family: Arial, sans-serif; font-size: 18px; color: #24292e;">simple-toolkit-for-termux</h2>
+          <td align="center" valign="middle">
+            <h2 style="margin: 0; font-family: Arial, sans-serif; font-size: 18px; color: #24292e; text-align: center;">simple-toolkit-for-termux</h2>
           </td>
         </tr>
       </table>
     </td>
   </tr>
 
-  <!-- الصف الثاني: الصورة الكبيرة وبجانبها الأزرار الطولية لملء الفراغ بدقة -->
+  <!-- الصف الثاني: الصورة الكبيرة وبجانبها الأزرار وفيف منتصف الفراغ الأسفل توجد الأيقونة -->
   <tr>
     <td valign="top" style="width: 270px;">
       <img width="270" height="666" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
     </td>
-    <td valign="top" style="padding-left: 15px; width: 130px;">
-      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px;">
-        <a href="https://t.me/Baylaks" style="text-decoration: none; display: block;">
-          <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="width: 120px; display: block;">
-        </a>
-        <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: block;">
-          <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" style="width: 120px; display: block;">
-        </a>
-        <a href="https://baylak-egypt.blogspot.com/" style="text-decoration: none; display: block;">
-          <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" style="width: 120px; display: block;">
-        </a>
+    <td valign="top" style="padding-left: 15px; width: 130px; text-align: center;">
+      <!-- حاوية للأزرار والأيقونة لضبطها في منتصف الفراغ بدقة -->
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 100%; gap: 20px;">
+        
+        <!-- الأزرار -->
+        <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+          <a href="https://t.me/Baylaks" style="text-decoration: none; display: block;">
+            <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="width: 120px; display: block; margin: 0 auto;">
+          </a>
+          <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: block;">
+            <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" style="width: 120px; display: block; margin: 0 auto;">
+          </a>
+          <a href="https://baylak-egypt.blogspot.com/" style="text-decoration: none; display: block;">
+            <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" style="width: 120px; display: block; margin: 0 auto;">
+          </a>
+        </div>
+
+        <!-- الأيقونة في منتصف الفراغ أسفل الأزرار -->
+        <div style="margin-top: auto; margin-bottom: auto;">
+          <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 12px; display: block; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        </div>
+
       </div>
     </td>
   </tr>
