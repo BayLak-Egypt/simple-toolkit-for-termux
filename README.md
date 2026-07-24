@@ -1,65 +1,66 @@
-<table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 400px;">
-  <!-- الصف الأول: الهيدر (الاسم في المنتصف) -->
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="400">
+  <!-- الصف الأول: العنوان -->
   <tr>
-    <td colspan="2" style="padding-bottom: 15px;">
-      <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; border: 1px solid #e1e4e8; border-radius: 6px; padding: 15px 10px; background-color: #f6f8fa;">
+    <td colspan="2" align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 15px; border-radius: 6px;">
+      <h3 style="margin: 0; font-family: Arial, sans-serif; color: #24292e;">simple-toolkit-for-termux</h3>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="10"></td>
+  </tr>
+  <!-- الصف الثاني: الصورة والأزرار والأيقونة -->
+  <tr>
+    <td align="left" valign="top" width="270">
+      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="270" height="566" alt="Toolkit Preview">
+    </td>
+    <td align="center" valign="top" width="130">
+      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <!-- الأزرار في الأعلى -->
         <tr>
-          <td align="center" valign="middle">
-            <h2 style="margin: 0; font-family: Arial, sans-serif; font-size: 18px; color: #24292e; text-align: center;">simple-toolkit-for-termux</h2>
+          <td align="center" valign="top" style="padding-top: 10px;">
+            <table border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td align="center" style="padding-bottom: 8px;">
+                  <a href="https://t.me/Baylaks"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="110"></a>
+                </td>
+              </tr>
+              <tr>
+                <td align="center" style="padding-bottom: 8px;">
+                  <a href="https://www.youtube.com/@baylak-egypt/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" width="110"></a>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="https://baylak-egypt.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" width="110"></a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <!-- مسافة فارغة كبيرة لدفع الأيقونة للأسفل تماماً -->
+        <tr>
+          <td height="320"></td>
+        </tr>
+        <!-- الأيقونة في قاع الفراغ بالأسفل -->
+        <tr>
+          <td align="center" valign="bottom">
+            <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 10px;">
           </td>
         </tr>
       </table>
     </td>
   </tr>
-
-  <!-- الصف الثاني: الصورة والأزرار والأيقونة -->
-  <tr>
-    <td valign="top" style="width: 270px;">
-      <img width="270" height="666" alt="test" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
-    </td>
-    <td valign="top" style="padding-left: 15px; width: 130px; text-align: center;">
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 100%; gap: 20px;">
-        
-        <!-- الأزرار -->
-        <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
-          <a href="https://t.me/Baylaks" style="text-decoration: none; display: block;">
-            <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="width: 120px; display: block; margin: 0 auto;">
-          </a>
-          <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: block;">
-            <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" style="width: 120px; display: block; margin: 0 auto;">
-          </a>
-          <a href="https://baylak-egypt.blogspot.com/" style="text-decoration: none; display: block;">
-            <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" style="width: 120px; display: block; margin: 0 auto;">
-          </a>
-        </div>
-
-        <!-- الأيقونة في منتصف الفراغ أسفل الأزرار -->
-        <div style="margin-top: auto; margin-bottom: auto;">
-          <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 12px; display: block;">
-        </div>
-
-      </div>
-    </td>
-  </tr>
 </table>
 
 
 
 
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="100" height="100" alt="Logo">
-    </td>
-    <td valign="middle">
-      <h1>simple-toolkit-for-termux</h1>
-      <a href="https://t.me/Baylaks"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-      <a href="https://www.youtube.com/@baylak-egypt/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-      <a href="https://baylak-egypt.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger"></a>
-    </td>
-  </tr>
-</table>
-<img width="400" height="986" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" />
+
+
+
+
+
+
 
 ---
  A powerful and elegant modular framework for Termux. Features a smart plugin system for effortless tool management, stunning custom UI banners, auto-dependency verification, and smooth navigation. Level up your workflow! 🛠️✨
