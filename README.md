@@ -1,5 +1,10 @@
-<table align="center" border="0" cellpadding="0" cellspacing="0" width="400">
-  <!-- الصف الأول: العنوان -->
+لجعل الجدول يمتد بعرض الصفحة بالكامل (عرضي بالكامل)، قمنا بتغيير العرض الكلي إلى `100%` وتوزيع الأعمدة بحيث تأخذ الصورة المساحة الأكبر وتبقى الأزرار والأيقونة في الجانب الأيمن بشكل منسق ومملوء بالكامل.
+
+إليك الكود المحدث ليملأ عرض الصفحة تماماً:
+
+```html
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 100%;">
+  <!-- الصف الأول: العنوان بعرض الصفحة -->
   <tr>
     <td colspan="2" align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 15px; border-radius: 6px;">
       <h3 style="margin: 0; font-family: Arial, sans-serif; color: #24292e;">simple-toolkit-for-termux</h3>
@@ -10,10 +15,10 @@
   </tr>
   <!-- الصف الثاني: الصورة والأزرار والأيقونة -->
   <tr>
-    <td align="left" valign="top" width="270">
-      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="270" height="566" alt="Toolkit Preview">
+    <td align="left" valign="top" style="width: 70%;">
+      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="100%" height="566" alt="Toolkit Preview" style="display: block; border-radius: 6px; object-fit: cover;">
     </td>
-    <td align="center" valign="top" width="130">
+    <td align="center" valign="top" style="width: 30%; padding-left: 15px;">
       <table border="0" cellpadding="0" cellspacing="0" width="100%">
         <!-- الأزرار في الأعلى -->
         <tr>
@@ -37,11 +42,11 @@
             </table>
           </td>
         </tr>
-        <!-- مسافة فارغة كبيرة لدفع الأيقونة للأسفل تماماً -->
+        <!-- مسافة فارغة لضبط مكان الأيقونة -->
         <tr>
-          <td height="320"></td>
+          <td height="140"></td>
         </tr>
-        <!-- الأيقونة في قاع الفراغ بالأسفل -->
+        <!-- الأيقونة -->
         <tr>
           <td align="center" valign="bottom">
             <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 10px;">
@@ -52,6 +57,7 @@
   </tr>
 </table>
 
+```
 
 
 
