@@ -1,5 +1,5 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 400px;">
-  <!-- الصف الأول: الهيدر (الاسم في المنتصف بدون أيقونة) -->
+  <!-- الصف الأول: الهيدر (الاسم في المنتصف) -->
   <tr>
     <td colspan="2" style="padding-bottom: 15px;">
       <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; border: 1px solid #e1e4e8; border-radius: 6px; padding: 15px 10px; background-color: #f6f8fa;">
@@ -12,13 +12,12 @@
     </td>
   </tr>
 
-  <!-- الصف الثاني: الصورة الكبيرة وبجانبها الأزرار وفيف منتصف الفراغ الأسفل توجد الأيقونة -->
+  <!-- الصف الثاني: الصورة والأزرار والأيقونة -->
   <tr>
     <td valign="top" style="width: 270px;">
-      <img width="270" height="666" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
+      <img width="270" height="666" alt="test" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
     </td>
     <td valign="top" style="padding-left: 15px; width: 130px; text-align: center;">
-      <!-- حاوية للأزرار والأيقونة لضبطها في منتصف الفراغ بدقة -->
       <div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 100%; gap: 20px;">
         
         <!-- الأزرار -->
@@ -36,7 +35,7 @@
 
         <!-- الأيقونة في منتصف الفراغ أسفل الأزرار -->
         <div style="margin-top: auto; margin-bottom: auto;">
-          <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 12px; display: block; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+          <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 12px; display: block;">
         </div>
 
       </div>
