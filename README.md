@@ -1,5 +1,5 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 400px;">
-  <!-- الصف الأول: الهيدر (الشعار والعنوان والأزرار العرضية) -->
+  <!-- الصف الأول: الهيدر (الشعار والعنوان فقط بدون تكرار للأزرار) -->
   <tr>
     <td colspan="2" style="padding-bottom: 15px;">
       <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; border: 1px solid #e1e4e8; border-radius: 6px; padding: 10px; background-color: #f6f8fa;">
@@ -8,40 +8,33 @@
             <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 6px; display: block;">
           </td>
           <td valign="middle" style="padding-left: 10px;">
-            <h2 style="margin: 0 0 10px 0; font-family: Arial, sans-serif; font-size: 18px; color: #24292e;">simple-toolkit-for-termux</h2>
-            <div>
-              <a href="https://t.me/Baylaks" style="text-decoration: none; display: inline-block; margin-bottom: 4px;"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-              <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: inline-block; margin-bottom: 4px;"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-              <a href="https://baylak-egypt.blogspot.com/" style="text-decoration: none; display: inline-block; margin-bottom: 4px;"><img src="https://img.shields.io/badge/Blogger-FF5722?style=flat-square&logo=blogger&logoColor=white" alt="Blogger"></a>
-            </div>
+            <h2 style="margin: 0; font-family: Arial, sans-serif; font-size: 18px; color: #24292e;">simple-toolkit-for-termux</h2>
           </td>
         </tr>
       </table>
     </td>
   </tr>
 
-  <!-- الصف الثاني: الصورة الكبيرة وبجانبها الأزرار الطولية لاستغلال الفراغ -->
+  <!-- الصف الثاني: الصورة الكبيرة وبجانبها الأزرار الطولية لملء الفراغ بدقة -->
   <tr>
-    <td valign="top" style="width: 400px;">
-      <img width="400" height="986" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
+    <td valign="top" style="width: 270px;">
+      <img width="270" height="666" alt="test (2)" src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" style="display: block; border-radius: 6px;" />
     </td>
-    <td valign="top" style="padding-left: 10px; width: 120px;">
-      <!-- الأزرار الطولية في الفراغ الجانبي بجانب الصورة -->
-      <div style="display: flex; flex-direction: column; gap: 8px;">
-        <a href="https://t.me/Baylaks" style="text-decoration: none; display: block; margin-bottom: 8px;">
-          <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="width: 110px; display: block;">
+    <td valign="top" style="padding-left: 15px; width: 130px;">
+      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px;">
+        <a href="https://t.me/Baylaks" style="text-decoration: none; display: block;">
+          <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="width: 120px; display: block;">
         </a>
-        <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: block; margin-bottom: 8px;">
-          <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" style="width: 110px; display: block;">
+        <a href="https://www.youtube.com/@baylak-egypt/videos" style="text-decoration: none; display: block;">
+          <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" style="width: 120px; display: block;">
         </a>
         <a href="https://baylak-egypt.blogspot.com/" style="text-decoration: none; display: block;">
-          <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" style="width: 110px; display: block;">
+          <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" style="width: 120px; display: block;">
         </a>
       </div>
     </td>
   </tr>
 </table>
-
 
 
 
