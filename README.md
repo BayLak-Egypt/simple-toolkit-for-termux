@@ -1,3 +1,7 @@
+    <td align="left" valign="top" style="width: 70%;">
+      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="100%" height="566" alt="Toolkit Preview" style="display: block; border-radius: 6px; object-fit: cover;">
+    </td>
+
 <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 100%;">
   <!-- الصف الأول: العنوان بعرض الصفحة -->
   <tr>
