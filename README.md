@@ -1,20 +1,23 @@
  <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 100%;">
   
-  <!-- 4. العنوان -->
+
+  <!-- 3. الصورة الثانية بجانب العنوان في نفس الصف -->
   <tr>
-    <td align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 12px; border-radius: 6px; margin-bottom: 15px;">
-      <h3 style="margin: 0; font-family: Arial, sans-serif; color: #24292e;">simple-toolkit-for-termux</h3>
-    </td>  
-  </tr>
-  
-  <!-- 3. الصورة الثانية (أسفل الجدول) -->
-  <tr>
-    <td align="center" style="padding-bottom: 25px;">
-      <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="150" alt="الصورة الثانية" style="display: block; border-radius: 6px;">
+    <td align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 12px; border-radius: 6px;">
+      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+          <!-- الصورة الصغيرة -->
+          <td align="center" style="width: 15%;">
+            <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="50" alt="الصورة الثانية" style="display: block; border-radius: 6px;">
+          </td>
+          <!-- العنوان بجانبها -->
+          <td align="center" style="width: 85%;">
+            <h3 style="margin: 0; font-family: Arial, sans-serif; color: #24292e;">simple-toolkit-for-termux</h3>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
-
-  
   
 
 <!-- 1. الصورة الأولى (في الأعلى) -->
