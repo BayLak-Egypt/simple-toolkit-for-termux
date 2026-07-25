@@ -1,60 +1,44 @@
-    <td align="left" valign="top" style="width: 70%;">
-      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="100%" height="566" alt="Toolkit Preview" style="display: block; border-radius: 6px; object-fit: cover;">
-    </td>
-
-<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 100%;">
-  <!-- الصف الأول: العنوان بعرض الصفحة -->
+ <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 100%;">
+  
+  <!-- 4. العنوان -->
   <tr>
-    <td colspan="2" align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 15px; border-radius: 6px;">
+    <td align="center" style="background-color: #f6f8fa; border: 1px solid #e1e4e8; padding: 12px; border-radius: 6px; margin-bottom: 15px;">
       <h3 style="margin: 0; font-family: Arial, sans-serif; color: #24292e;">simple-toolkit-for-termux</h3>
+    </td>  
+  </tr>
+  
+  <!-- 3. الصورة الثانية (أسفل الجدول) -->
+  <tr>
+    <td align="center" style="padding-bottom: 25px;">
+      <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="150" alt="الصورة الثانية" style="display: block; border-radius: 6px;">
     </td>
   </tr>
+
+  
+  
+
+<!-- 1. الصورة الأولى (في الأعلى) -->
   <tr>
-    <td colspan="2" height="10"></td>
-  </tr>
-  <!-- الصف الثاني: الصورة والأزرار والأيقونة -->
-  <tr>
-    <td align="left" valign="top" style="width: 70%;">
-      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="100%" height="566" alt="Toolkit Preview" style="display: block; border-radius: 6px; object-fit: cover;">
+    <td align="center" style="padding-bottom: 20px;">
+      <img src="https://github.com/user-attachments/assets/c9942c8a-7e6f-421d-99d1-2ffb48ebde2f" width="100%" alt="الصورة الأولى" style="display: block; border-radius: 6px;">
     </td>
-    <td align="center" valign="top" style="width: 30%; padding-left: 15px;">
-      <table border="0" cellpadding="0" cellspacing="0" width="100%">
-        <!-- الأزرار في الأعلى -->
+</table>
+   
+
+    
+<table border="0" cellpadding="0" cellspacing="0">
         <tr>
-          <td align="center" valign="top" style="padding-top: 10px;">
-            <table border="0" cellpadding="0" cellspacing="0">
-              <tr>
-                <td align="center" style="padding-bottom: 8px;">
-                  <a href="https://t.me/Baylaks"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="110"></a>
-                </td>
-              </tr>
-              <tr>
-                <td align="center" style="padding-bottom: 8px;">
-                  <a href="https://www.youtube.com/@baylak-egypt/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" width="110"></a>
-                </td>
-              </tr>
-              <tr>
-                <td align="center">
-                  <a href="https://baylak-egypt.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" width="110"></a>
-                </td>
-              </tr>
-            </table>
+          <td align="center" style="padding: 0 5px;">
+            <a href="https://t.me/Baylaks"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="110"></a>
           </td>
-        </tr>
-        <!-- مسافة فارغة لضبط مكان الأيقونة -->
-        <tr>
-          <td height="140"></td>
-        </tr>
-        <!-- الأيقونة -->
-        <tr>
-          <td align="center" valign="bottom">
-            <img src="https://github.com/user-attachments/assets/586cd795-c859-4ba7-a7b8-488d9365d7e2" width="90" height="90" alt="Logo" style="border-radius: 10px;">
+          <td align="center" style="padding: 0 5px;">
+            <a href="https://www.youtube.com/@baylak-egypt/videos"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" width="110"></a>
+          </td>
+          <td align="center" style="padding: 0 5px;">
+            <a href="https://baylak-egypt.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" width="110"></a>
           </td>
         </tr>
       </table>
-    </td>
-  </tr>
-</table>
 
 
 
