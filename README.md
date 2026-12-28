@@ -76,8 +76,8 @@
 
 ---
 
+###  <a href="https://baylak-egypt.github.io/img.html?img=%F0%9F%93%A5"><img src="https://raw.githubusercontent.com/BayLak-Egypt/baylak-egypt.github.io/refs/heads/main/img/Letter%20Love%20Sticker%20by%20iamkai.co.gif" alt="📥" height="24" /></a> Installation & Setup
 
-### 📥 Installation & Setup
 
 Follow these steps one by one to install and run the toolkit on Termux:
 
@@ -114,8 +114,10 @@ Follow these steps one by one to install and run the toolkit on Termux:
 
 ---
 
-### 📂 How to Add New Tools?
+###  <a href="https://baylak-egypt.github.io/img.html?img=📂"><img src="https://raw.githubusercontent.com/BayLak-Egypt/baylak-egypt.github.io/refs/heads/main/img/gif.gif" alt="📂" height="30" /></a>  How to Add New Tools?
 Simply drop your Python script inside the `library/` folder. Ensure it contains a `run()` function, a `DESCRIPTION`, and a `GROUP_ID` to integrate it seamlessly into the toolkit.
+
+
 
 ---
 
@@ -131,4 +133,4 @@ The following content is provided for educational and awareness purposes only, a
 
 ---
 
-**Made with ❤️ by BayLak (Egypt <img src="https://github.com/user-attachments/assets/637a365d-98e8-4a47-814c-11965370d212" width="35" height="15" alt="Egypt flag"/>)**
+**Made with  <a href="https://baylak-egypt.github.io/img.html?img=%E2%9D%A4%EF%B8%8F"><img src="https://raw.githubusercontent.com/BayLak-Egypt/baylak-egypt.github.io/refs/heads/main/img/Heart%20Love%20Sticker%20by%20Aleksey%20Efremov.gif" alt="❤️" height="14" /></a>  by BayLak (Egypt <img src="https://github.com/user-attachments/assets/637a365d-98e8-4a47-814c-11965370d212" width="35" height="15" alt="Egypt flag"/>)**
